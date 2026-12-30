@@ -38,4 +38,4 @@ Put the competition files `train.csv` and `test.csv` in `./data/`. Run each note
 
 You properly should comment out what models arent needed.
 
-See [the project notes](docs/DOCUMENTATION.md) for the cleaning decisions, EDA findings and all 19 model results.
+See [the project notes](main/DOCUMENTATION.md) for the cleaning decisions, EDA findings and all 19 model results.
